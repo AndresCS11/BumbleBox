@@ -1,3 +1,9 @@
+ My contribution: I worked with the Crall Lab
+  on BumbleBox, testing the codebase and running experiments with it to study the
+  behavior of Bombus ephippiatus bumblebee colonies.
+
+
+
 # The BumbleBox: an open-source platform for collecting and quantifying behavior in bumblebees
 
 ![MastersFigure1final_lowres](https://github.com/Crall-Lab/BumbleBox/assets/102829182/f4c060cb-423d-47ce-b37c-edd3d5f6d22b)
