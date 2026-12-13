@@ -1,6 +1,6 @@
  My contribution: I worked with the Crall Lab
   on BumbleBox, testing the codebase and running experiments with it to study the
-  behavior of Bombus ephippiatus bumblebee colonies.
+  behavior of Bombus ephippiatus bumblebee colonies. — Andrés Castro Siller (@AndresCS11)
 
 
 
